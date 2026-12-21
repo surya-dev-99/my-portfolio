@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Surya Pandilla - B.Tech CSE Student and Aspiring Software Developer">
+<title>Surya Pandilla | Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: #f8fafc;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+#particles {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 16px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(8,13,25,.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #23334a;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 14px;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+section {
+  padding: 100px 9% 60px;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.tag {
+  color: #38bdf8;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: clamp(40px, 7vw, 75px);
+  line-height: 1.2;
+  margin: 15px 0;
+}
+
+.highlight {
+  color: #38bdf8;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #aab5c8;
+  max-width: 620px;
+  font-size: 17px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 25px;
+  margin-right: 10px;
+  padding: 12px 24px;
+  border-radius: 7px;
+  background: #0284c7;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #38bdf8;
+  color: #08111e;
+  transform: translateY(-3px);
+}
+
+.outline {
+  background: transparent;
+  border: 1px solid #38bdf8;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+}
+
+.about, .project, .education {
+  background: rgba(17,27,44,.88);
+  border: 1px solid #23334a;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  transition: .3s;
+}
+
+.about:hover, .project:hover, .education:hover {
+  border-color: #38bdf8;
+  transform: translateY(-3px);
+}
+
+.about p, .project p, .education p {
+  color: #b5c1d1;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.skill {
+  background: #111b2c;
+  border: 1px solid #23334a;
+  padding: 12px 20px;
+  border-radius: 8px;
+  color: #7dd3fc;
+  transition: .3s;
+}
+
+.skill:hover {
+  transform: translateY(-4px);
+  border-color: #38bdf8;
+}
+
+.project h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.contact a:not(.btn) {
+  color: #38bdf8;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.contact p {
+  margin: 14px 0;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #060a13;
+  color: #8492a6;
+}
+
+@media(max-width:650px) {
+  header {
+    padding: 14px 4%;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  nav a {
+    margin: 0;
+    font-size: 11px;
+  }
+
+  section {
+    padding-left: 6%;
+    padding-right: 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+  <div class="logo">Surya.</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HOME -->
+
+<section class="hero" id="home">
+  <span class="tag">WELCOME TO MY PORTFOLIO</span>
+
+  <h1>
+    Hi, I'm <span class="highlight">Surya Pandilla</span>
+  </h1>
+
+  <h2>Future Software Developer</h2>
+
+  <p>
+    I'm a B.Tech Computer Science and Engineering student
+    passionate about programming, technology, web development
+    and problem-solving. I love learning new skills and
+    building creative digital solutions.
+  </p>
+
+  <div>
+    <a href="#projects" class="btn">Explore My Work</a>
+    <a href="#contact" class="btn outline">Contact Me</a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+  <h2>About Me</h2>
+
+  <div class="about">
+    <p>
+      I'm Surya Pandilla, a Computer Science and Engineering
+      student at Sri Venkateshwara College of Engineering
+      and Technology.
+
+      <br><br>
+
+      I am interested in software development, programming
+      and modern technologies. I continuously work on
+      improving my technical knowledge and practical skills.
+
+      <br><br>
+
+      My goal is to become a skilled software developer
+      and start my professional journey in the IT industry.
+    </p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+  <h2>Technical Skills</h2>
+
+  <div class="skills">
+    <div class="skill">C</div>
+    <div class="skill">Java</div>
+    <div class="skill">Python</div>
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">MySQL</div>
+    <div class="skill">Git</div>
+    <div class="skill">GitHub</div>
+    <div class="skill">VS Code</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="project">
+    <h3>Personal Digital Portfolio</h3>
+
+    <p>
+      A professional and responsive portfolio website
+      created to showcase my education, technical skills,
+      projects and contact information.
+    </p>
+
+    <p><br>Technologies: HTML, CSS, JavaScript</p>
+
+    <a class="btn outline"
+       href="https://github.com/surya-dev-991"
+       target="_blank">
+       View GitHub
+    </a>
+  </div>
+
+  <!-- Add your future projects here -->
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+  <h2>Education</h2>
+
+  <div class="education">
+    <h3>Bachelor of Technology</h3>
+    <p>Computer Science and Engineering (CSE)</p>
+    <p>Sri Venkateshwara College of Engineering and Technology</p>
+    <p>Expected Graduation: 2027</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section id="contact" class="contact">
+  <h2>Let's Connect</h2>
+
+  <div class="about">
+
+    <p>
+      I'm always interested in learning, connecting
+      and exploring new opportunities in the IT industry.
+    </p>
+
+    <p>
+      📧 Email:
+      <a href="mailto:suryapandilla72@gmail.com">
+        suryapandilla72@gmail.com
+      </a>
+    </p>
+
+    <p>
+      💻 GitHub:
+      <a href="https://github.com/surya-dev-991"
+         target="_blank">
+        Visit My GitHub
+      </a>
+    </p>
+
+    <p>
+      💼 LinkedIn:
+      <a href="https://www.linkedin.com/in/surya-narayana-b40264285"
+         target="_blank">
+        Connect on LinkedIn
+      </a>
+    </p>
+
+    <a class="btn"
+       href="mailto:suryapandilla72@gmail.com?subject=Portfolio%20Enquiry">
+       Send Me an Email
+    </a>
+
+    <a class="btn outline"
+       href="https://github.com/surya-dev-991"
+       target="_blank">
+       GitHub Profile
+    </a>
+
+    <a class="btn outline"
+       href="https://www.linkedin.com/in/surya-narayana-b40264285"
+       target="_blank">
+       LinkedIn Profile
+    </a>
+
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Surya Pandilla | Personal Portfolio</p>
+  <p>Designed with passion and dedication.</p>
+</footer>
+
+<!-- LIVE BACKGROUND ANIMATION -->
+
+<script>
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+let particles = [];
+
+function resize() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+
+  particles = Array.from({length: 45}, () => ({
+    x: Math.random() * canvas.width,
+    y: Math.random() * canvas.height,
+    size: Math.random() * 2 + 1,
+    speed: Math.random() * 0.5 + 0.2
+  }));
+}
+
+function animate() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  particles.forEach(p => {
+    p.y -= p.speed;
+
+    if (p.y < 0) {
+      p.y = canvas.height;
+      p.x = Math.random() * canvas.width;
+    }
+
+    ctx.beginPath();
+    ctx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+    ctx.fillStyle = "#38bdf8";
+    ctx.globalAlpha = 0.5;
+    ctx.fill();
+  });
+
+  ctx.globalAlpha = 1;
+  requestAnimationFrame(animate);
+}
+
+window.addEventListener("resize", resize);
+resize();
+animate();
+</script>
+
+</body>
+</html>
